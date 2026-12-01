@@ -5,35 +5,21 @@ import './Resume.css';
 const experience = [
   {
     role: 'Software Developer Intern',
-    company: 'Your Company Name',
+    company: 'Future Intern',
     period: '2026 – Present',
     desc: 'Building full-stack web features using React, Node.js, and MongoDB. Collaborating with senior developers, participating in code reviews, and contributing to production deployments.',
     tags: ['React', 'Node.js', 'MongoDB'],
-  },
-  {
-    role: 'Freelance Web Developer',
-    company: 'Self-employed',
-    period: '2025 – 2026',
-    desc: 'Developed responsive websites for small businesses using HTML, CSS, and JavaScript. Integrated APIs and managed client requirements independently.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'APIs'],
-  },
+  }
 ];
 
 const education = [
   {
-    degree: "Bachelor's in Computer Science",
-    school: 'Your University',
-    period: '2022 – 2026',
+    degree: "Bachelor's in Software Engineering",
+    school: 'Hraramaya University',
+    period: '2022 – 2027',
     desc: 'Relevant coursework: Data Structures, Algorithms, Web Development, Database Systems, Software Engineering.',
     tags: ['CS', 'Web Dev', 'Databases'],
-  },
-  {
-    degree: 'High School Diploma',
-    school: 'Your High School',
-    period: '2018 – 2022',
-    desc: 'Graduated with distinction. Participated in coding competitions and tech clubs.',
-    tags: ['Programming', 'Mathematics'],
-  },
+  }
 ];
 
 function TimelineItem({ item, isExp }) {

@@ -5,7 +5,7 @@ import './About.css';
 const highlights = [
   { icon: <FiCode />, label: 'Frontend', desc: 'React, HTML, CSS, JS' },
   { icon: <FiServer />, label: 'Backend', desc: 'Node.js, Express' },
-  { icon: <FiDatabase />, label: 'Database', desc: 'MongoDB, MySQL' },
+  { icon: <FiDatabase />, label: 'Database', desc: 'MongoDB, Postgres' },
   { icon: <FiAward />, label: 'Intern', desc: 'Currently learning & growing' },
 ];
 
